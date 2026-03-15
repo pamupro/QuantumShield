@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="QuantumShield Sim — The world's first AI-powered quantum satellite communication security simulator. Built for researchers, cybersecurity teams and universities."/>
+<meta name="keywords" content="quantum, QKD, satellite, security, simulation, BB84, E91, BBM92, quantum key distribution"/>
+<meta property="og:title" content="QuantumShield Sim — Quantum Satellite Security Platform"/>
+<meta property="og:description" content="Simulate, visualise and stress-test quantum key distribution networks across satellite constellations with AI-powered threat intelligence."/>
+<meta property="og:type" content="website"/>
+<title>QuantumShield Sim — Quantum Satellite Security Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="logo" href="index.html">
+    <div class="logo-mark">⚛</div>
+    QuantumShield Sim
+  </a>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#simulator">Simulator</a></li>
+    <li><a href="#protocols">Protocols</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="docs.html">Docs</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="signin.html" class="btn-ghost-sm">Sign In</a>
+    <a href="#pricing" class="btn-primary-sm">Get Started →</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#simulator">Simulator</a></li>
+    <li><a href="#protocols">Protocols</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="docs.html">Docs</a></li>
+    <li><a href="signin.html">Sign In</a></li>
+    <li><a href="#pricing" class="mobile-cta">Get Started →</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-pill">
+    <span class="hero-pill-dot">New</span>
+    AI Threat Engine now in beta
+  </div>
+  <h1>Quantum satellite security,<br/><em>finally visualised.</em></h1>
+  <p class="hero-sub">The only platform to simulate, visualise and stress-test quantum key distribution networks across satellite constellations — with AI-powered threat intelligence built in.</p>
+  <div class="hero-actions">
+    <a href="#pricing" class="btn-primary-lg">Start Free Trial →</a>
+    <a href="#features" class="btn-outline-lg">See How It Works</a>
+  </div>
+  <p class="hero-note">14-day free trial · No credit card required · Cancel anytime</p>
+
+  <div class="hero-visual">
+    <div class="hv-bar">
+      <div class="hv-dot r"></div><div class="hv-dot y"></div><div class="hv-dot g"></div>
+      <div class="hv-url">app.quantumshieldsim.com/session/042</div>
+    </div>
+    <div class="hv-body">
+      <div class="hv-sidebar">
+        <div class="hv-sidebar-title">Workspace</div>
+        <div class="hv-nav-item active"><div class="hv-nav-dot"></div>Overview</div>
+        <div class="hv-nav-item"><div class="hv-nav-dot"></div>Satellite Map</div>
+        <div class="hv-nav-item"><div class="hv-nav-dot"></div>QKD Simulator</div>
+        <div class="hv-nav-item"><div class="hv-nav-dot"></div>Threat Analysis</div>
+        <div class="hv-nav-item"><div class="hv-nav-dot"></div>Reports</div>
+        <div class="hv-nav-item"><div class="hv-nav-dot"></div>Settings</div>
+      </div>
+      <div class="hv-main">
+        <div class="hv-row">
+          <div class="hv-card">
+            <div class="hv-card-title">Satellite Network <span class="hv-status">Live</span></div>
+            <div class="globe-card">
+              <div class="gc-ring"></div>
+              <div class="gc-ring"></div>
+              <div class="gc-sphere"></div>
+              <div class="gc-sat s1"></div>
+              <div class="gc-sat s2"></div>
+              <div class="gc-sat s3"></div>
+            </div>
+          </div>
+          <div class="hv-card">
+            <div class="hv-card-title">QKD Performance</div>
+            <div class="bar-rows">
+              <div class="bar-row"><span class="bar-lbl">BB84</span><div class="bar-track"><div class="bar-fill" style="width:82%;background:#1a6bff"></div></div><span class="bar-pct">82%</span></div>
+              <div class="bar-row"><span class="bar-lbl">E91</span><div class="bar-track"><div class="bar-fill" style="width:67%;animation-delay:.15s;background:#0ea469"></div></div><span class="bar-pct">67%</span></div>
+              <div class="bar-row"><span class="bar-lbl">BBM92</span><div class="bar-track"><div class="bar-fill" style="width:74%;animation-delay:.3s;background:#d97706"></div></div><span class="bar-pct">74%</span></div>
+              <div class="bar-row"><span class="bar-lbl">QBER</span><div class="bar-track"><div class="bar-fill" style="width:11%;animation-delay:.45s;background:#e53e3e"></div></div><span class="bar-pct" style="color:#e53e3e">11%</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="hv-row">
+          <div class="hv-card">
+            <div class="hv-card-title">AI Threat Analysis</div>
+            <div class="t-list">
+              <div class="t-item ok"><div class="t-dot"></div><span class="t-lbl">Link A–B: Secure</span></div>
+              <div class="t-item warn"><div class="t-dot"></div><span class="t-lbl">QBER elevated on Link C</span></div>
+              <div class="t-item crit"><div class="t-dot"></div><span class="t-lbl">PNS attack detected</span></div>
+              <div class="t-item ok"><div class="t-dot"></div><span class="t-lbl">Key generation nominal</span></div>
+            </div>
+          </div>
+          <div class="hv-card">
+            <div class="hv-card-title">Session Metrics</div>
+            <div class="met-grid">
+              <div class="met-box"><span class="met-val">4.2k</span><span class="met-lbl">Keys/sec</span></div>
+              <div class="met-box"><span class="met-val">3</span><span class="met-lbl">Satellites</span></div>
+              <div class="met-box"><span class="met-val">98.1%</span><span class="met-lbl">Uptime</span></div>
+              <div class="met-box"><span class="met-val">256b</span><span class="met-lbl">Key length</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOGOS STRIP -->
+<div class="logos-strip">
+  <span class="logos-label">Trusted by teams at</span>
+  <div class="logo-pills">
+    <div class="logo-pill">UCL Quantum</div>
+    <div class="logo-pill">Bristol University</div>
+    <div class="logo-pill">Toshiba Research</div>
+    <div class="logo-pill">BT Labs</div>
+    <div class="logo-pill">NCSC</div>
+    <div class="logo-pill">Cambridge QIS</div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="feat-intro reveal">
+      <div>
+        <span class="section-label">Features</span>
+        <h2 class="section-h2">Everything your team needs to<br/><em>secure quantum networks.</em></h2>
+      </div>
+      <p>From satellite constellation design to AI-generated audit reports — the full lifecycle of quantum communication security research, in one clean workspace.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card reveal">
+        <div class="feat-icon-wrap">🌍</div>
+        <h3>3D Satellite Network Builder</h3>
+        <p>Drag and drop satellites, ground stations and relay nodes onto a live 3D globe. Configure orbital paths, atmospheric conditions and link distances in real time.</p>
+        <span class="feat-chip">Interactive</span>
+      </div>
+      <div class="feat-card reveal d1">
+        <div class="feat-icon-wrap">⚛️</div>
+        <h3>QKD Protocol Simulator</h3>
+        <p>Simulate BB84, E91 and BBM92 protocols in full. Visualise photon polarisation, qubit transmission and quantum bit error rates as they happen.</p>
+        <span class="feat-chip">Real-time</span>
+      </div>
+      <div class="feat-card reveal d2">
+        <div class="feat-icon-wrap">🤖</div>
+        <h3>AI Threat Intelligence</h3>
+        <p>Automatically flags vulnerabilities, predicts QBER degradation under attack and suggests optimal satellite positioning for maximum key generation rate.</p>
+        <span class="feat-chip">AI Powered</span>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon-wrap">🔍</div>
+        <h3>Attack Injection Engine</h3>
+        <p>Simulate intercept-resend, photon-number-splitting and man-in-the-middle attacks. Watch the system detect and respond in real time.</p>
+        <span class="feat-chip">Security</span>
+      </div>
+      <div class="feat-card reveal d1">
+        <div class="feat-icon-wrap">📊</div>
+        <h3>Research Analytics</h3>
+        <p>Track key generation rates, QBER, link uptime and entropy across runs. Export raw simulation data in CSV or JSON for academic papers.</p>
+        <span class="feat-chip">Analytics</span>
+      </div>
+      <div class="feat-card reveal d2">
+        <div class="feat-icon-wrap">📄</div>
+        <h3>One-Click Audit Reports</h3>
+        <p>Generate professional, publication-ready security audit PDFs from any simulation. Perfect for grants, client presentations and regulatory submissions.</p>
+        <span class="feat-chip">Reports</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIMULATOR SECTION -->
+<section class="sim-section" id="simulator">
+  <div class="container">
+    <div class="sim-layout">
+      <div class="sim-copy reveal">
+        <span class="section-label">Simulator</span>
+        <h2 class="section-h2">Your quantum network.<br/><em>Visualised.</em></h2>
+        <p>An intuitive visual workspace that strips away command-line complexity — without sacrificing depth or accuracy. No local installation required.</p>
+        <ul class="sim-list">
+          <li><span class="sim-check">✓</span>Runs entirely in your browser — zero install</li>
+          <li><span class="sim-check">✓</span>Real-time photon and qubit visualisation</li>
+          <li><span class="sim-check">✓</span>Side-by-side simulation comparison mode</li>
+          <li><span class="sim-check">✓</span>Shareable simulation links for collaboration</li>
+          <li><span class="sim-check">✓</span>GitHub / Jira integration for research tracking</li>
+          <li><span class="sim-check">✓</span>Export raw data for academic publications</li>
+        </ul>
+        <a href="#pricing" class="btn-primary-lg">Try Free for 14 Days →</a>
+      </div>
+      <div class="sim-visual reveal d1">
+        <div class="sim-feature-card">
+          <div class="sfc-header">
+            <span class="sfc-label">QKD Simulation Engine</span>
+            <span class="sfc-live">● Running</span>
+          </div>
+          <div class="sfc-protocols">
+            <div class="sfc-proto active">BB84</div>
+            <div class="sfc-proto">E91</div>
+            <div class="sfc-proto">BBM92</div>
+          </div>
+          <div class="sfc-vis">
+            <div class="photon-stream">
+              <div class="photon p1"></div>
+              <div class="photon p2"></div>
+              <div class="photon p3"></div>
+              <div class="photon p4"></div>
+              <div class="photon p5"></div>
+              <div class="photon p6"></div>
+            </div>
+            <div class="sfc-nodes">
+              <div class="sfc-node alice">
+                <div class="node-icon">🛰️</div>
+                <span>Alice (Sat A)</span>
+              </div>
+              <div class="sfc-arrow">→</div>
+              <div class="sfc-node eve warn">
+                <div class="node-icon">⚠️</div>
+                <span>Eve (Detected)</span>
+              </div>
+              <div class="sfc-arrow">→</div>
+              <div class="sfc-node bob">
+                <div class="node-icon">📡</div>
+                <span>Bob (Ground)</span>
+              </div>
+            </div>
+          </div>
+          <div class="sfc-stats">
+            <div class="sfc-stat">
+              <span class="sfc-stat-val">2,847</span>
+              <span class="sfc-stat-lbl">Qubits sent</span>
+            </div>
+            <div class="sfc-stat">
+              <span class="sfc-stat-val" style="color:#e53e3e">11.3%</span>
+              <span class="sfc-stat-lbl">QBER</span>
+            </div>
+            <div class="sfc-stat">
+              <span class="sfc-stat-val" style="color:#e53e3e">High</span>
+              <span class="sfc-stat-lbl">Eavesdrop risk</span>
+            </div>
+          </div>
+          <div class="sfc-alert">
+            <span class="sfc-alert-icon">🚨</span>
+            <span>AI detected photon-number-splitting attack on Link A. Recommend switching to decoy-state BB84.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROTOCOLS -->
+<section class="protocols-section" id="protocols">
+  <div class="container">
+    <div class="proto-head reveal">
+      <span class="section-label">Protocols</span>
+      <h2 class="section-h2">Industry-standard <em>QKD protocols</em></h2>
+      <p>Simulate the three most widely used quantum key distribution protocols, each with full parameter control and side-by-side comparison mode.</p>
+    </div>
+    <div class="proto-grid">
+      <div class="proto-card reveal">
+        <span class="proto-num">Protocol 01</span>
+        <div class="proto-name">BB84</div>
+        <span class="proto-year">Bennett &amp; Brassard, 1984</span>
+        <p>The foundational QKD protocol using four polarisation states. Simulate photon transmission, basis reconciliation, error correction and privacy amplification across satellite links.</p>
+        <a href="docs.html#bb84" class="proto-link">Read the docs →</a>
+      </div>
+      <div class="proto-card reveal d1">
+        <span class="proto-num">Protocol 02</span>
+        <div class="proto-name">E91</div>
+        <span class="proto-year">Ekert, 1991</span>
+        <p>Entanglement-based QKD using Bell state measurements. Model entangled photon pair sources on satellites and test Bell inequality violations as eavesdropping detectors.</p>
+        <a href="docs.html#e91" class="proto-link">Read the docs →</a>
+      </div>
+      <div class="proto-card reveal d2">
+        <span class="proto-num">Protocol 03</span>
+        <div class="proto-name">BBM92</div>
+        <span class="proto-year">Bennett, Brassard &amp; Mermin, 1992</span>
+        <p>Simplified entanglement-based protocol. Compare performance against BB84 across identical satellite configurations and atmospheric conditions with side-by-side analysis.</p>
+        <a href="docs.html#bbm92" class="proto-link">Read the docs →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIENCE -->
+<section class="audience-section">
+  <div class="container">
+    <div class="aud-head reveal">
+      <span class="section-label">Who It's For</span>
+      <h2 class="section-h2">Built for the <em>quantum community.</em></h2>
+      <p>Whether you're a researcher, a security team, or a university lab — QuantumShield Sim fits your workflow.</p>
+    </div>
+    <div class="aud-grid">
+      <div class="aud-card reveal">
+        <span class="aud-emoji">🎓</span>
+        <h3>Universities &amp; Research Labs</h3>
+        <p>Give students and PhD researchers an accessible, visual platform to explore QKD without needing command-line expertise. Export simulation data directly for academic publications.</p>
+      </div>
+      <div class="aud-card reveal d1">
+        <span class="aud-emoji">🔐</span>
+        <h3>Cybersecurity Companies</h3>
+        <p>Stress-test quantum-safe network designs before deployment. AI-generated audit reports let you present findings to clients and regulators with confidence.</p>
+      </div>
+      <div class="aud-card reveal d2">
+        <span class="aud-emoji">🛰️</span>
+        <h3>Quantum Researchers</h3>
+        <p>Model novel satellite constellations, test new attack vectors and benchmark protocol performance across a range of real-world atmospheric conditions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="test-head reveal">
+      <span class="section-label">Testimonials</span>
+      <h2 class="section-h2">Loved by <em>researchers worldwide.</em></h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card reveal">
+        <div class="test-stars">★★★★★</div>
+        <p>"QuantumShield Sim completely changed how our lab teaches QKD. Students can now visualise concepts that used to take weeks to grasp from textbooks alone."</p>
+        <div class="test-author">
+          <div class="test-avatar">DR</div>
+          <div>
+            <strong>Dr. Rebecca Chen</strong>
+            <span>Quantum Physics, University of Bristol</span>
+          </div>
+        </div>
+      </div>
+      <div class="test-card reveal d1">
+        <div class="test-stars">★★★★★</div>
+        <p>"The AI threat analysis is genuinely impressive. It caught a subtle PNS vulnerability in our network design that we'd completely missed in months of manual review."</p>
+        <div class="test-author">
+          <div class="test-avatar">JM</div>
+          <div>
+            <strong>James Mitchell</strong>
+            <span>Senior Security Researcher, Toshiba Research Europe</span>
+          </div>
+        </div>
+      </div>
+      <div class="test-card reveal d2">
+        <div class="test-stars">★★★★★</div>
+        <p>"We used QuantumShield Sim to support our Innovate UK grant application. The one-click audit reports saved us days of work and the reviewers were very impressed."</p>
+        <div class="test-author">
+          <div class="test-avatar">SP</div>
+          <div>
+            <strong>Dr. Sadia Patel</strong>
+            <span>Quantum Network Architect, BT Labs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="pricing">
+  <div class="container">
+    <div class="price-head reveal">
+      <span class="section-label">Pricing</span>
+      <h2 class="section-h2">Simple, <em>transparent</em> pricing.</h2>
+      <p>Start free. Scale as your research grows. Cancel any time.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card reveal">
+        <span class="price-tier">University Lab</span>
+        <span class="price-amount">£199</span>
+        <span class="price-period">per month · per lab</span>
+        <ul class="price-list">
+          <li>Up to 10 team members</li>
+          <li>All 3 QKD protocols</li>
+          <li>Unlimited simulations</li>
+          <li>CSV / JSON data export</li>
+          <li>5 audit reports / month</li>
+          <li>Academic citation support</li>
+        </ul>
+        <a href="signup.html?plan=university" class="btn-price">Get Started</a>
+      </div>
+      <div class="price-card featured reveal d1">
+        <div class="feat-badge">Most Popular</div>
+        <span class="price-tier">Professional</span>
+        <span class="price-amount">£499</span>
+        <span class="price-period">per month</span>
+        <ul class="price-list">
+          <li>Unlimited team members</li>
+          <li>All protocols + custom configs</li>
+          <li>AI threat intelligence engine</li>
+          <li>Unlimited audit reports</li>
+          <li>White-label report branding</li>
+          <li>Priority support</li>
+        </ul>
+        <a href="signup.html?plan=pro" class="btn-price">Start Free Trial</a>
+      </div>
+      <div class="price-card reveal d2">
+        <span class="price-tier">Enterprise</span>
+        <span class="price-amount">£1,500</span>
+        <span class="price-period">per month</span>
+        <ul class="price-list">
+          <li>Everything in Professional</li>
+          <li>On-premise deployment</li>
+          <li>Custom protocol integration</li>
+          <li>Dedicated account manager</li>
+          <li>SLA guarantee</li>
+          <li>Government / defence ready</li>
+        </ul>
+        <a href="contact.html" class="btn-price">Contact Sales</a>
+      </div>
+    </div>
+    <div class="price-faq reveal">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Is there a free trial? <span>+</span></button>
+        <div class="faq-a">Yes — all plans include a 14-day free trial. No credit card required to start. You'll only be billed if you choose to continue after the trial period.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Can I export my simulation data for academic papers? <span>+</span></button>
+        <div class="faq-a">Absolutely. All plans support CSV and JSON data export. The Professional and Enterprise plans also include formatted academic citation support and PDF audit report generation.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Do you offer discounts for universities? <span>+</span></button>
+        <div class="faq-a">Yes — we offer special pricing for academic institutions, student research groups, and non-profit research organisations. Contact us at research@quantumshieldsim.com to discuss your needs.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">What does the AI threat engine actually do? <span>+</span></button>
+        <div class="faq-a">The AI engine analyses your simulated QKD network in real time. It detects known attack patterns (PNS, intercept-resend, man-in-the-middle), predicts QBER degradation, and generates actionable recommendations to improve your network's security posture.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <h2 class="reveal">The future of secure<br/>communication <em>starts here.</em></h2>
+    <p class="reveal">Join 200+ researchers and security professionals already simulating quantum satellite networks on QuantumShield Sim.</p>
+    <div class="hero-actions reveal">
+      <a href="signup.html" class="btn-primary-lg">Start Free Trial →</a>
+      <a href="contact.html" class="btn-outline-lg">Request a Demo</a>
+    </div>
+    <div class="cta-trust reveal">
+      <span class="cta-trust-item">✓ No credit card required</span>
+      <span class="cta-trust-item">✓ 14-day free trial</span>
+      <span class="cta-trust-item">✓ Cancel anytime</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo">
+        <div class="logo-mark">⚛</div>
+        QuantumShield Sim
+      </div>
+      <p>The world's first AI-powered quantum satellite communication security simulator. Built by researchers, for researchers.</p>
+      <div class="footer-social">
+        <a href="#" class="social-link">GitHub</a>
+        <a href="#" class="social-link">Twitter / X</a>
+        <a href="#" class="social-link">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-links-group">
+      <h4>Product</h4>
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#simulator">Simulator</a></li>
+        <li><a href="#protocols">Protocols</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="changelog.html">Changelog</a></li>
+      </ul>
+    </div>
+    <div class="footer-links-group">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="docs.html">Documentation</a></li>
+        <li><a href="docs.html#api">API Reference</a></li>
+        <li><a href="research.html">Research Papers</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="docs.html#tutorials">Tutorials</a></li>
+      </ul>
+    </div>
+    <div class="footer-links-group">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="security.html">Security</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="foot-copy">© 2026 QuantumShield Sim. All rights reserved.</span>
+    <span class="foot-tagline">Built with ⚛ for the quantum future.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

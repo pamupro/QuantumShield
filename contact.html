@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Contact — QuantumShield Sim</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<nav id="navbar">
+  <a class="logo" href="index.html"><div class="logo-mark">⚛</div>QuantumShield Sim</a>
+  <ul class="nav-links">
+    <li><a href="index.html#features">Features</a></li>
+    <li><a href="index.html#protocols">Protocols</a></li>
+    <li><a href="index.html#pricing">Pricing</a></li>
+    <li><a href="docs.html">Docs</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="signin.html" class="btn-ghost-sm">Sign In</a>
+    <a href="index.html#pricing" class="btn-primary-sm">Get Started →</a>
+  </div>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="index.html#features">Features</a></li>
+    <li><a href="index.html#protocols">Protocols</a></li>
+    <li><a href="index.html#pricing">Pricing</a></li>
+    <li><a href="docs.html">Docs</a></li>
+    <li><a href="signin.html">Sign In</a></li>
+    <li><a href="index.html#pricing" class="mobile-cta">Get Started →</a></li>
+  </ul>
+</div>
+
+<div class="page-hero" style="margin-top:60px">
+  <span class="section-label">Contact</span>
+  <h1>Get in <em>touch.</em></h1>
+  <p>Whether you have a question, want a demo, or are interested in enterprise pricing — we'd love to hear from you.</p>
+</div>
+
+<div class="page-content">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start">
+    <div>
+      <h2 style="font-size:1.3rem;font-weight:700;letter-spacing:-0.02em;margin-bottom:20px">Send us a message</h2>
+      <form id="contactForm" onsubmit="submitForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">First name</label>
+            <input type="text" class="form-input" placeholder="John" required/>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Last name</label>
+            <input type="text" class="form-input" placeholder="Smith" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email address</label>
+          <input type="email" class="form-input" placeholder="john@university.ac.uk" required/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Organisation</label>
+          <input type="text" class="form-input" placeholder="University / Company"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Subject</label>
+          <select class="form-select form-input">
+            <option>General enquiry</option>
+            <option>Enterprise / sales</option>
+            <option>Demo request</option>
+            <option>University discount</option>
+            <option>Technical support</option>
+            <option>Research partnership</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-textarea" placeholder="Tell us about your project or question..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary-lg" style="width:100%;justify-content:center">Send Message →</button>
+        <p id="formSuccess" style="display:none;margin-top:14px;font-size:0.85rem;color:#0ea469;text-align:center">✓ Message sent! We'll get back to you within 24 hours.</p>
+      </form>
+    </div>
+    <div>
+      <h2 style="font-size:1.3rem;font-weight:700;letter-spacing:-0.02em;margin-bottom:20px">Other ways to reach us</h2>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div style="padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:var(--off)">
+          <div style="font-size:1.3rem;margin-bottom:8px">📧</div>
+          <strong style="font-size:0.9rem">General enquiries</strong>
+          <p style="font-size:0.85rem;color:var(--muted);margin-top:4px">hello@quantumshieldsim.com</p>
+        </div>
+        <div style="padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:var(--off)">
+          <div style="font-size:1.3rem;margin-bottom:8px">🔬</div>
+          <strong style="font-size:0.9rem">Research &amp; academic partnerships</strong>
+          <p style="font-size:0.85rem;color:var(--muted);margin-top:4px">research@quantumshieldsim.com</p>
+        </div>
+        <div style="padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:var(--off)">
+          <div style="font-size:1.3rem;margin-bottom:8px">💼</div>
+          <strong style="font-size:0.9rem">Enterprise &amp; sales</strong>
+          <p style="font-size:0.85rem;color:var(--muted);margin-top:4px">sales@quantumshieldsim.com</p>
+        </div>
+        <div style="padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:var(--off)">
+          <div style="font-size:1.3rem;margin-bottom:8px">🛠️</div>
+          <strong style="font-size:0.9rem">Technical support</strong>
+          <p style="font-size:0.85rem;color:var(--muted);margin-top:4px">support@quantumshieldsim.com</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="logo" href="index.html"><div class="logo-mark">⚛</div>QuantumShield Sim</a>
+      <p>The world's first AI-powered quantum satellite communication security simulator.</p>
+    </div>
+    <div class="footer-links-group"><h4>Product</h4><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="docs.html">Docs</a></li></ul></div>
+    <div class="footer-links-group"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="foot-copy">© 2026 QuantumShield Sim. All rights reserved.</span>
+    <span class="foot-tagline">Built with ⚛ for the quantum future.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+function submitForm(e) {
+  e.preventDefault();
+  document.getElementById('formSuccess').style.display = 'block';
+  e.target.reset();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Documentation — QuantumShield Sim</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<nav id="navbar">
+  <a class="logo" href="index.html"><div class="logo-mark">⚛</div>QuantumShield Sim</a>
+  <ul class="nav-links">
+    <li><a href="index.html#features">Features</a></li>
+    <li><a href="index.html#protocols">Protocols</a></li>
+    <li><a href="index.html#pricing">Pricing</a></li>
+    <li><a href="docs.html" class="active">Docs</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="signin.html" class="btn-ghost-sm">Sign In</a>
+    <a href="index.html#pricing" class="btn-primary-sm">Get Started →</a>
+  </div>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="index.html#features">Features</a></li>
+    <li><a href="index.html#protocols">Protocols</a></li>
+    <li><a href="index.html#pricing">Pricing</a></li>
+    <li><a href="signin.html">Sign In</a></li>
+    <li><a href="index.html#pricing" class="mobile-cta">Get Started →</a></li>
+  </ul>
+</div>
+
+<div class="docs-layout">
+  <aside class="docs-sidebar">
+    <h3>Getting Started</h3>
+    <ul>
+      <li><a href="#intro" class="active">Introduction</a></li>
+      <li><a href="#quickstart">Quick Start</a></li>
+      <li><a href="#concepts">Core Concepts</a></li>
+    </ul>
+    <h3>Protocols</h3>
+    <ul>
+      <li><a href="#bb84">BB84</a></li>
+      <li><a href="#e91">E91</a></li>
+      <li><a href="#bbm92">BBM92</a></li>
+    </ul>
+    <h3>Features</h3>
+    <ul>
+      <li><a href="#satellite-builder">Satellite Builder</a></li>
+      <li><a href="#ai-threat">AI Threat Engine</a></li>
+      <li><a href="#reports">Audit Reports</a></li>
+      <li><a href="#exports">Data Export</a></li>
+    </ul>
+    <h3>API Reference</h3>
+    <ul>
+      <li><a href="#api">Overview</a></li>
+      <li><a href="#api-auth">Authentication</a></li>
+      <li><a href="#api-simulations">Simulations</a></li>
+    </ul>
+  </aside>
+
+  <main class="docs-content">
+    <span class="section-label">Documentation</span>
+    <h1 id="intro">Introduction</h1>
+    <p class="docs-lead">QuantumShield Sim is the world's first browser-based AI-powered quantum satellite communication security simulator. This guide will help you get up and running quickly.</p>
+    <div class="docs-divider"></div>
+
+    <h2 id="quickstart">Quick Start</h2>
+    <p>To begin your first simulation, create an account and navigate to your workspace dashboard. Click <strong>New Simulation</strong> and select your desired QKD protocol.</p>
+    <div class="docs-card">
+      <h4>⚡ Your first simulation in 3 steps</h4>
+      <p>1. Choose a protocol (BB84 recommended for beginners) · 2. Place at least 2 satellites and 1 ground station · 3. Click <strong>Run Simulation</strong> to start.</p>
+    </div>
+
+    <h2 id="concepts">Core Concepts</h2>
+    <p>QuantumShield Sim models quantum key distribution (QKD) over free-space optical links between satellites and ground stations. Key parameters include:</p>
+    <p><strong>QBER (Quantum Bit Error Rate)</strong> — The ratio of erroneous bits to total received bits. A QBER above ~11% typically indicates eavesdropping or high channel noise.</p>
+    <p><strong>Key Generation Rate</strong> — The number of secret key bits produced per second after error correction and privacy amplification.</p>
+    <p><strong>Link Efficiency</strong> — A composite measure of atmospheric transmittance, detector efficiency, and pointing accuracy for each satellite-to-ground link.</p>
+
+    <div class="docs-divider"></div>
+
+    <h2 id="bb84">BB84 Protocol</h2>
+    <p>Proposed by Charles Bennett and Gilles Brassard in 1984, BB84 is the original and most widely studied QKD protocol. It encodes key bits in the polarisation states of individual photons.</p>
+    <p><strong>How it works:</strong> Alice (the sender) prepares photons in one of four polarisation states — horizontal (0°), vertical (90°), diagonal (45°), or anti-diagonal (135°) — chosen randomly from two bases (rectilinear and diagonal). Bob measures each photon using a randomly chosen basis. After transmission, Alice and Bob publicly compare their basis choices and discard measurements where they used different bases. The remaining bits form the raw key.</p>
+    <pre><code># Example BB84 simulation parameters
+protocol = "BB84"
+num_qubits = 10000
+channel_loss_db = 3.5      # dB loss over satellite link
+detector_efficiency = 0.85
+dark_count_rate = 100      # per second
+expected_qber_threshold = 0.11</code></pre>
+
+    <h2 id="e91">E91 Protocol</h2>
+    <p>Proposed by Artur Ekert in 1991, E91 uses quantum entanglement between pairs of photons. A source (which can be on a satellite) produces entangled photon pairs and distributes them to Alice and Bob. Security is guaranteed by the violation of Bell's inequalities — any eavesdropping disrupts entanglement and is detectable.</p>
+
+    <h2 id="bbm92">BBM92 Protocol</h2>
+    <p>A simplified version of E91 proposed by Bennett, Brassard and Mermin in 1992. BBM92 uses the same entangled photon pairs as E91 but uses the simpler basis-comparison sifting of BB84, making it easier to implement in practice.</p>
+
+    <div class="docs-divider"></div>
+
+    <h2 id="satellite-builder">Satellite Network Builder</h2>
+    <p>The 3D satellite network builder allows you to create and configure multi-node quantum networks. You can place satellites in low Earth orbit (LEO), medium Earth orbit (MEO), or geostationary orbit (GEO), and connect them with ground stations at any geographic location.</p>
+    <p>Each link can be configured with custom atmospheric parameters including cloud cover probability, turbulence strength, and pointing error to model realistic channel conditions.</p>
+
+    <h2 id="ai-threat">AI Threat Intelligence Engine</h2>
+    <p>The AI engine runs continuously during your simulation and analyses network behaviour for signs of common QKD attacks:</p>
+    <p><strong>Intercept-Resend (IR):</strong> An eavesdropper intercepts each qubit, measures it and resends a new qubit. Detectable via elevated QBER (~25% for random basis choice).</p>
+    <p><strong>Photon-Number Splitting (PNS):</strong> Exploits multi-photon pulses in weak coherent pulse (WCP) sources. The AI flags configurations with high mean photon number without decoy-state countermeasures.</p>
+    <p><strong>Man-in-the-Middle (MitM):</strong> Detects inconsistencies in timing and detection statistics that suggest an active relay attack on the quantum channel.</p>
+
+    <h2 id="reports">Audit Reports</h2>
+    <p>One-click PDF audit reports are available on Professional and Enterprise plans. Reports include a full simulation summary, QBER analysis, identified vulnerabilities, AI recommendations, and a risk score suitable for regulatory or grant submissions.</p>
+
+    <h2 id="exports">Data Export</h2>
+    <p>All simulation data can be exported in CSV or JSON format. Exported data includes timestamped measurements for all metrics: key generation rate, QBER, link efficiency, photon counts, and error correction overhead.</p>
+
+    <div class="docs-divider"></div>
+
+    <h2 id="api">API Overview</h2>
+    <p>The QuantumShield Sim REST API allows you to programmatically create simulations, retrieve results and integrate with your own research pipelines. API access is available on Professional and Enterprise plans.</p>
+    <p>Base URL: <code>https://api.quantumshieldsim.com/v1</code></p>
+
+    <h2 id="api-auth">Authentication</h2>
+    <p>All API requests require a Bearer token in the <code>Authorization</code> header. Generate your API key from your account settings page.</p>
+    <pre><code>curl -H "Authorization: Bearer YOUR_API_KEY" \
+  https://api.quantumshieldsim.com/v1/simulations</code></pre>
+
+    <h2 id="api-simulations">Simulations Endpoint</h2>
+    <pre><code># Create a new simulation
+POST /v1/simulations
+{
+  "protocol": "BB84",
+  "num_qubits": 10000,
+  "satellites": [
+    { "id": "SAT_A", "orbit": "LEO", "altitude_km": 550 }
+  ],
+  "ground_stations": [
+    { "id": "GS_1", "lat": 51.5, "lng": -0.1 }
+  ]
+}
+
+# Get simulation results
+GET /v1/simulations/{simulation_id}/results</code></pre>
+  </main>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

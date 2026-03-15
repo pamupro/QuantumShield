@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sign In — QuantumShield Sim</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+<style>
+.auth-wrap{
+  min-height:100vh;display:flex;align-items:center;justify-content:center;
+  background:var(--off);padding:80px 24px 40px;
+}
+.auth-card{
+  background:white;border:1px solid var(--border);
+  border-radius:20px;padding:48px 44px;
+  width:100%;max-width:420px;
+  box-shadow:var(--shadow-lg);
+}
+.auth-logo{display:flex;justify-content:center;margin-bottom:32px}
+.auth-h1{font-size:1.7rem;font-weight:800;letter-spacing:-0.04em;text-align:center;margin-bottom:6px}
+.auth-sub{font-size:0.88rem;color:var(--muted);text-align:center;margin-bottom:32px}
+.auth-divider{display:flex;align-items:center;gap:12px;margin:20px 0}
+.auth-divider span{font-size:0.75rem;color:var(--muted2);font-family:'DM Mono',monospace;white-space:nowrap}
+.auth-divider::before,.auth-divider::after{content:'';flex:1;height:1px;background:var(--border)}
+.auth-footer{text-align:center;margin-top:24px;font-size:0.85rem;color:var(--muted)}
+.auth-footer a{color:var(--blue);text-decoration:none;font-weight:500}
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+  <a class="logo" href="index.html"><div class="logo-mark">⚛</div>QuantumShield Sim</a>
+  <ul class="nav-links">
+    <li><a href="index.html#features">Features</a></li>
+    <li><a href="index.html#pricing">Pricing</a></li>
+    <li><a href="docs.html">Docs</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="signup.html" class="btn-primary-sm">Create Account</a>
+  </div>
+</nav>
+
+<div class="auth-wrap">
+  <div class="auth-card">
+    <div class="auth-logo">
+      <a class="logo" href="index.html"><div class="logo-mark">⚛</div>QuantumShield Sim</a>
+    </div>
+    <h1 class="auth-h1">Welcome back</h1>
+    <p class="auth-sub">Sign in to your workspace</p>
+
+    <form onsubmit="return false">
+      <div class="form-group">
+        <label class="form-label">Email address</label>
+        <input type="email" class="form-input" placeholder="you@example.com"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" style="display:flex;justify-content:space-between">
+          Password <a href="#" style="font-size:0.8rem;color:var(--blue);font-weight:400;text-decoration:none">Forgot password?</a>
+        </label>
+        <input type="password" class="form-input" placeholder="••••••••"/>
+      </div>
+      <button class="btn-primary-lg" style="width:100%;justify-content:center;margin-top:8px">Sign In →</button>
+    </form>
+
+    <div class="auth-footer">
+      Don't have an account? <a href="signup.html">Create one free</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
